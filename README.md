@@ -12,4 +12,4 @@
 - 🌱 My areas of interest: 2D Semiconductors & Emerging Devices | AI Accelerators & Integrated Circuit Design | Device–Circuit–Architecture Co-Design | AI for Science
 - 😊 Open-minded & Self-Motivated
 - ☀️ Life is a journey of discovery and adventure, always embracing new things and challenges : )
-- ⚡ I am actively seeking opportunities for internships : )
+- ⚡ I am actively seeking opportunities for internships!!!
